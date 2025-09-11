@@ -1,1401 +1,1575 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Doces Encantados - Confeitaria artesanal com bolos, doces finos e personalizados para festas e eventos especiais. Sabor incomparável e design exclusivo.">
-    <meta name="keywords" content="confeitaria, bolos personalizados, doces para festas, bolos decorados, confeiteira, doces gourmet, doces finos">
-    <title>Doces Encantados | Confeitaria Artesanal</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Doces Contentes - Confeitaria artesanal com bolos, doces finos e personalizados para festas e eventos especiais. Sabor incomparável e design exclusivo."
+    />
+    <meta
+      name="keywords"
+      content="confeitaria, bolos personalizados, doces para festas, bolos decorados, confeiteira, doces gourmet, doces finos"
+    />
+    <title>Doces Contentes | Confeitaria Artesanal</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
     <style>
-        /* Variáveis e Reset */
-        :root {
-            --cor-primaria: #ff85a2;
-            --cor-secundaria: #ffc0cb;
-            --cor-destaque: #ff4d6d;
-            --cor-texto: #333;
-            --cor-texto-claro: #666;
-            --cor-fundo: #fff;
-            --cor-fundo-alternativa: #fef6f8;
-            --fonte-principal: 'Montserrat', sans-serif;
-            --fonte-titulo: 'Playfair Display', serif;
-            --sombra: 0 5px 15px rgba(0, 0, 0, 0.1);
-            --borda-radius: 8px;
-            --transicao: all 0.3s ease;
-        }
+      /* Variáveis e Reset */
+      :root {
+        --cor-primaria: #ff85a2;
+        --cor-secundaria: #ffc0cb;
+        --cor-destaque: #ff4d6d;
+        --cor-texto: #333;
+        --cor-texto-claro: #666;
+        --cor-fundo: #fff;
+        --cor-fundo-alternativa: #fef6f8;
+        --fonte-principal: "Montserrat", sans-serif;
+        --fonte-titulo: "Playfair Display", serif;
+        --sombra: 0 5px 15px rgba(0, 0, 0, 0.1);
+        --borda-radius: 8px;
+        --transicao: all 0.3s ease;
+      }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-        body {
-            font-family: var(--fonte-principal);
-            color: var(--cor-texto);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
+      body {
+        font-family: var(--fonte-principal);
+        color: var(--cor-texto);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
 
-        /* Tipografia e Elementos Comuns */
-        h1, h2, h3, h4 {
-            font-family: var(--fonte-titulo);
-            margin-bottom: 1rem;
-            color: var(--cor-texto);
-        }
+      /* Tipografia e Elementos Comuns */
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--fonte-titulo);
+        margin-bottom: 1rem;
+        color: var(--cor-texto);
+      }
 
-        h1 {
-            font-size: 2.5rem;
-        }
+      h1 {
+        font-size: 2.5rem;
+      }
 
-        h2 {
-            font-size: 2rem;
-            position: relative;
-            padding-bottom: 0.5rem;
-        }
+      h2 {
+        font-size: 2rem;
+        position: relative;
+        padding-bottom: 0.5rem;
+      }
 
-        h2::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 60px;
-            height: 3px;
-            background-color: var(--cor-destaque);
-        }
+      h2::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 60px;
+        height: 3px;
+        background-color: var(--cor-destaque);
+      }
 
-        p {
-            margin-bottom: 1rem;
-            color: var(--cor-texto-claro);
-        }
+      p {
+        margin-bottom: 1rem;
+        color: var(--cor-texto-claro);
+      }
 
-        a {
-            color: var(--cor-destaque);
-            text-decoration: none;
-            transition: var(--transicao);
-        }
+      a {
+        color: var(--cor-destaque);
+        text-decoration: none;
+        transition: var(--transicao);
+      }
 
-        a:hover {
-            color: var(--cor-primaria);
-        }
+      a:hover {
+        color: var(--cor-primaria);
+      }
 
-        .container {
-            width: 90%;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 15px;
-        }
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+      }
 
-        .btn {
-            display: inline-block;
-            padding: 12px 30px;
-            background-color: var(--cor-destaque);
-            color: white;
-            border: none;
-            border-radius: var(--borda-radius);
-            cursor: pointer;
-            transition: var(--transicao);
-            font-weight: 600;
-            text-transform: uppercase;
-            font-size: 0.9rem;
-            letter-spacing: 1px;
-        }
+      .btn {
+        display: inline-block;
+        padding: 12px 30px;
+        background-color: var(--cor-destaque);
+        color: white;
+        border: none;
+        border-radius: var(--borda-radius);
+        cursor: pointer;
+        transition: var(--transicao);
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+        letter-spacing: 1px;
+      }
 
-        .btn:hover {
-            background-color: var(--cor-primaria);
-            transform: translateY(-3px);
-            box-shadow: var(--sombra);
-            color: white;
-        }
+      .btn:hover {
+        background-color: var(--cor-primaria);
+        transform: translateY(-3px);
+        box-shadow: var(--sombra);
+        color: white;
+      }
 
+      .section {
+        padding: 80px 0;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+
+      .section-title h2 {
+        display: inline-block;
+      }
+
+      .section-title h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+      }
+
+      /* Header e Navegação */
+      header {
+        background-color: var(--cor-fundo);
+        box-shadow: var(--sombra);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 0;
+      }
+
+      .logo {
+        font-family: var(--fonte-titulo);
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--cor-destaque);
+      }
+
+      .logo span {
+        color: var(--cor-primaria);
+      }
+
+      .nav-menu {
+        display: flex;
+        list-style: none;
+      }
+
+      .nav-item {
+        margin-left: 30px;
+      }
+
+      .nav-link {
+        font-weight: 600;
+        color: var(--cor-texto);
+        position: relative;
+      }
+
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--cor-destaque);
+        transition: var(--transicao);
+      }
+
+      .nav-link:hover::after {
+        width: 100%;
+      }
+
+      .mobile-menu {
+        display: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      /* Hero Section */
+      .hero {
+        background-image: linear-gradient(
+            rgba(255, 255, 255, 0.9),
+            rgba(255, 255, 255, 0.7)
+          ),
+          url("/api/placeholder/1920/1080");
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        text-align: center;
+        padding-top: 80px;
+      }
+
+      .hero-content {
+        max-width: 700px;
+        margin: 0 auto;
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+        color: var(--cor-texto);
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+      }
+
+      .hero-btns {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .secondary-btn {
+        background-color: transparent;
+        border: 2px solid var(--cor-destaque);
+        color: var(--cor-destaque);
+      }
+
+      .secondary-btn:hover {
+        background-color: var(--cor-destaque);
+        color: white;
+      }
+
+      /* Sobre */
+      .sobre {
+        background-color: var(--cor-fundo);
+      }
+
+      .sobre-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+      }
+
+      .sobre-img {
+        border-radius: var(--borda-radius);
+        overflow: hidden;
+        box-shadow: var(--sombra);
+      }
+
+      .sobre-img img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: var(--transicao);
+      }
+
+      .sobre-img:hover img {
+        transform: scale(1.05);
+      }
+
+      .sobre-text h2 {
+        text-align: left;
+      }
+
+      .sobre-text h2::after {
+        left: 0;
+        transform: none;
+      }
+
+      /* Produtos */
+      .produtos {
+        background-color: var(--cor-fundo-alternativa);
+      }
+
+      .produtos-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 30px;
+      }
+
+      .produto-card {
+        background-color: var(--cor-fundo);
+        border-radius: var(--borda-radius);
+        overflow: hidden;
+        box-shadow: var(--sombra);
+        transition: var(--transicao);
+      }
+
+      .produto-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .produto-img {
+        height: 200px;
+        overflow: hidden;
+      }
+
+      .produto-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: var(--transicao);
+      }
+
+      .produto-card:hover .produto-img img {
+        transform: scale(1.1);
+      }
+
+      .produto-info {
+        padding: 20px;
+      }
+
+      .produto-info h3 {
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+      }
+
+      .produto-info p {
+        font-size: 0.9rem;
+      }
+
+      .produto-price {
+        color: var(--cor-destaque);
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin: 10px 0;
+      }
+
+      .produto-btn {
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        font-size: 0.85rem;
+      }
+
+      /* Depoimentos */
+      .depoimentos {
+        background-color: var(--cor-fundo);
+      }
+
+      .depoimentos-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .depoimento-card {
+        background-color: var(--cor-fundo-alternativa);
+        padding: 30px;
+        border-radius: var(--borda-radius);
+        box-shadow: var(--sombra);
+        position: relative;
+      }
+
+      .depoimento-card::before {
+        content: "\201C";
+        font-family: Georgia, serif;
+        font-size: 5rem;
+        color: var(--cor-secundaria);
+        position: absolute;
+        top: -15px;
+        left: 10px;
+        opacity: 0.3;
+      }
+
+      .estrelas {
+        color: gold;
+        margin-bottom: 15px;
+      }
+
+      .cliente-info {
+        display: flex;
+        align-items: center;
+        margin-top: 20px;
+      }
+
+      .cliente-img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin-right: 15px;
+      }
+
+      .cliente-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .cliente-nome {
+        font-weight: 600;
+      }
+
+      /* Contato */
+      .contato {
+        background-color: var(--cor-fundo-alternativa);
+      }
+
+      .contato-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+      }
+
+      .contato-info h3 {
+        margin-bottom: 20px;
+      }
+
+      .contato-item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 20px;
+      }
+
+      .contato-icon {
+        font-size: 1.2rem;
+        color: var(--cor-destaque);
+        margin-right: 15px;
+        margin-top: 5px;
+      }
+
+      .social-media {
+        display: flex;
+        gap: 15px;
+        margin-top: 30px;
+      }
+
+      .social-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background-color: var(--cor-destaque);
+        color: white;
+        border-radius: 50%;
+        transition: var(--transicao);
+      }
+
+      .social-link:hover {
+        background-color: var(--cor-primaria);
+        transform: translateY(-5px);
+      }
+
+      .contato-form {
+        background-color: var(--cor-fundo);
+        padding: 30px;
+        border-radius: var(--borda-radius);
+        box-shadow: var(--sombra);
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-control {
+        width: 100%;
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        border-radius: var(--borda-radius);
+        font-family: var(--fonte-principal);
+        font-size: 1rem;
+        transition: var(--transicao);
+      }
+
+      .form-control:focus {
+        border-color: var(--cor-primaria);
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(255, 133, 162, 0.2);
+      }
+
+      textarea.form-control {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .submit-btn {
+        width: 100%;
+      }
+
+      /* FAQ */
+      .faq {
+        background-color: var(--cor-fundo);
+      }
+
+      .accordion {
+        border: 1px solid #eee;
+        border-radius: var(--borda-radius);
+        overflow: hidden;
+        margin-bottom: 15px;
+      }
+
+      .accordion-header {
+        background-color: var(--cor-fundo);
+        padding: 15px 20px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid transparent;
+        transition: var(--transicao);
+      }
+
+      .accordion-header:hover {
+        background-color: var(--cor-fundo-alternativa);
+      }
+
+      .accordion-header h3 {
+        font-size: 1.1rem;
+        margin: 0;
+      }
+
+      .accordion-icon {
+        font-size: 1.2rem;
+        transition: var(--transicao);
+      }
+
+      .accordion-content {
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease, padding 0.3s ease;
+      }
+
+      .accordion.active .accordion-header {
+        border-bottom: 1px solid #eee;
+      }
+
+      .accordion.active .accordion-icon {
+        transform: rotate(180deg);
+      }
+
+      .accordion.active .accordion-content {
+        padding: 20px;
+        max-height: 1000px;
+      }
+
+      /* Instagram Feed */
+      .instagram {
+        background-color: var(--cor-fundo-alternativa);
+        text-align: center;
+      }
+
+      .instagram-feed {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 15px;
+        margin-bottom: 30px;
+      }
+
+      .instagram-item {
+        border-radius: var(--borda-radius);
+        overflow: hidden;
+        position: relative;
+      }
+
+      .instagram-item img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+        transition: var(--transicao);
+      }
+
+      .instagram-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(255, 77, 109, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: var(--transicao);
+      }
+
+      .instagram-overlay i {
+        color: white;
+        font-size: 2rem;
+      }
+
+      .instagram-item:hover img {
+        transform: scale(1.1);
+      }
+
+      .instagram-item:hover .instagram-overlay {
+        opacity: 1;
+      }
+
+      .instagram-follow {
+        display: inline-block;
+        font-weight: 600;
+        font-size: 1.1rem;
+      }
+
+      /* CTA */
+      .cta {
+        background-image: linear-gradient(
+            rgba(255, 255, 255, 0.9),
+            rgba(255, 255, 255, 0.9)
+          ),
+          url("/api/placeholder/1920/600");
+        background-size: cover;
+        background-attachment: fixed;
+        text-align: center;
+        padding: 100px 0;
+      }
+
+      .cta h2 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+      }
+
+      .cta p {
+        max-width: 700px;
+        margin: 0 auto 30px;
+        font-size: 1.1rem;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #333;
+        color: white;
+        padding: 60px 0 0;
+      }
+
+      .footer-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-bottom: 40px;
+      }
+
+      .footer-item h3 {
+        color: white;
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+
+      .footer-item h3::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 2px;
+        background-color: var(--cor-destaque);
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 10px;
+      }
+
+      .footer-links a {
+        color: #ddd;
+        transition: var(--transicao);
+      }
+
+      .footer-links a:hover {
+        color: var(--cor-destaque);
+        padding-left: 5px;
+      }
+
+      .footer-newsletter p {
+        color: #ddd;
+        margin-bottom: 20px;
+      }
+
+      .newsletter-form {
+        display: flex;
+      }
+
+      .newsletter-input {
+        padding: 10px 15px;
+        border: none;
+        flex-grow: 1;
+        border-radius: var(--borda-radius) 0 0 var(--borda-radius);
+      }
+
+      .newsletter-btn {
+        background-color: var(--cor-destaque);
+        color: white;
+        border: none;
+        padding: 0 15px;
+        border-radius: 0 var(--borda-radius) var(--borda-radius) 0;
+        cursor: pointer;
+        transition: var(--transicao);
+      }
+
+      .newsletter-btn:hover {
+        background-color: var(--cor-primaria);
+      }
+
+      .copyright {
+        text-align: center;
+        padding: 20px 0;
+        border-top: 1px solid #444;
+        font-size: 0.9rem;
+        color: #ddd;
+      }
+
+      /* Whatsapp Flutuante */
+      .whatsapp-float {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #25d366;
+        color: white;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        z-index: 100;
+        transition: var(--transicao);
+      }
+
+      .whatsapp-float:hover {
+        transform: scale(1.1);
+        background-color: #20b956;
+      }
+
+      /* Responsividade */
+      @media (max-width: 1024px) {
         .section {
-            padding: 80px 0;
-        }
-
-        .section-title {
-            text-align: center;
-            margin-bottom: 50px;
-        }
-
-        .section-title h2 {
-            display: inline-block;
-        }
-
-        .section-title h2::after {
-            left: 50%;
-            transform: translateX(-50%);
-            width: 80px;
-        }
-
-        /* Header e Navegação */
-        header {
-            background-color: var(--cor-fundo);
-            box-shadow: var(--sombra);
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-        }
-
-        .logo {
-            font-family: var(--fonte-titulo);
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--cor-destaque);
-        }
-
-        .logo span {
-            color: var(--cor-primaria);
-        }
-
-        .nav-menu {
-            display: flex;
-            list-style: none;
-        }
-
-        .nav-item {
-            margin-left: 30px;
-        }
-
-        .nav-link {
-            font-weight: 600;
-            color: var(--cor-texto);
-            position: relative;
-        }
-
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            bottom: -5px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background-color: var(--cor-destaque);
-            transition: var(--transicao);
-        }
-
-        .nav-link:hover::after {
-            width: 100%;
-        }
-
-        .mobile-menu {
-            display: none;
-            font-size: 1.5rem;
-            cursor: pointer;
-        }
-
-        /* Hero Section */
-        .hero {
-            background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7)), url('/api/placeholder/1920/1080');
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            text-align: center;
-            padding-top: 80px;
-        }
-
-        .hero-content {
-            max-width: 700px;
-            margin: 0 auto;
+          padding: 60px 0;
         }
 
         .hero h1 {
-            font-size: 3rem;
-            margin-bottom: 1.5rem;
-            color: var(--cor-texto);
+          font-size: 2.5rem;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .mobile-menu {
+          display: block;
         }
 
-        .hero p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
+        .nav-menu {
+          position: fixed;
+          top: 80px;
+          left: -100%;
+          flex-direction: column;
+          background-color: var(--cor-fundo);
+          width: 100%;
+          text-align: center;
+          transition: 0.3s;
+          box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+          padding: 20px 0;
+        }
+
+        .nav-menu.active {
+          left: 0;
+        }
+
+        .nav-item {
+          margin: 15px 0;
+        }
+
+        .hero {
+          height: auto;
+          padding: 150px 0 80px;
+        }
+
+        .hero h1 {
+          font-size: 2rem;
         }
 
         .hero-btns {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
+          flex-direction: column;
+          gap: 15px;
         }
 
-        .secondary-btn {
-            background-color: transparent;
-            border: 2px solid var(--cor-destaque);
-            color: var(--cor-destaque);
-        }
-
-        .secondary-btn:hover {
-            background-color: var(--cor-destaque);
-            color: white;
-        }
-
-        /* Sobre */
-        .sobre {
-            background-color: var(--cor-fundo);
-        }
-
-        .sobre-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-        }
-
-        .sobre-img {
-            border-radius: var(--borda-radius);
-            overflow: hidden;
-            box-shadow: var(--sombra);
-        }
-
-        .sobre-img img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: var(--transicao);
-        }
-
-        .sobre-img:hover img {
-            transform: scale(1.05);
-        }
-
-        .sobre-text h2 {
-            text-align: left;
-        }
-
-        .sobre-text h2::after {
-            left: 0;
-            transform: none;
-        }
-
-        /* Produtos */
-        .produtos {
-            background-color: var(--cor-fundo-alternativa);
-        }
-
-        .produtos-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 30px;
-        }
-
-        .produto-card {
-            background-color: var(--cor-fundo);
-            border-radius: var(--borda-radius);
-            overflow: hidden;
-            box-shadow: var(--sombra);
-            transition: var(--transicao);
-        }
-
-        .produto-card:hover {
-            transform: translateY(-10px);
-        }
-
-        .produto-img {
-            height: 200px;
-            overflow: hidden;
-        }
-
-        .produto-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: var(--transicao);
-        }
-
-        .produto-card:hover .produto-img img {
-            transform: scale(1.1);
-        }
-
-        .produto-info {
-            padding: 20px;
-        }
-
-        .produto-info h3 {
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-        }
-
-        .produto-info p {
-            font-size: 0.9rem;
-        }
-
-        .produto-price {
-            color: var(--cor-destaque);
-            font-weight: 700;
-            font-size: 1.2rem;
-            margin: 10px 0;
-        }
-
-        .produto-btn {
-            width: 100%;
-            text-align: center;
-            padding: 10px;
-            font-size: 0.85rem;
-        }
-
-        /* Depoimentos */
-        .depoimentos {
-            background-color: var(--cor-fundo);
-        }
-
-        .depoimentos-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .depoimento-card {
-            background-color: var(--cor-fundo-alternativa);
-            padding: 30px;
-            border-radius: var(--borda-radius);
-            box-shadow: var(--sombra);
-            position: relative;
-        }
-
-        .depoimento-card::before {
-            content: '\201C';
-            font-family: Georgia, serif;
-            font-size: 5rem;
-            color: var(--cor-secundaria);
-            position: absolute;
-            top: -15px;
-            left: 10px;
-            opacity: 0.3;
-        }
-
-        .estrelas {
-            color: gold;
-            margin-bottom: 15px;
-        }
-
-        .cliente-info {
-            display: flex;
-            align-items: center;
-            margin-top: 20px;
-        }
-
-        .cliente-img {
-            width: 50px;
-            height: 50px;
-            border-radius: 50%;
-            overflow: hidden;
-            margin-right: 15px;
-        }
-
-        .cliente-img img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .cliente-nome {
-            font-weight: 600;
-        }
-
-        /* Contato */
-        .contato {
-            background-color: var(--cor-fundo-alternativa);
-        }
-
+        .sobre-content,
         .contato-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-        }
-
-        .contato-info h3 {
-            margin-bottom: 20px;
-        }
-
-        .contato-item {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 20px;
-        }
-
-        .contato-icon {
-            font-size: 1.2rem;
-            color: var(--cor-destaque);
-            margin-right: 15px;
-            margin-top: 5px;
-        }
-
-        .social-media {
-            display: flex;
-            gap: 15px;
-            margin-top: 30px;
-        }
-
-        .social-link {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 40px;
-            height: 40px;
-            background-color: var(--cor-destaque);
-            color: white;
-            border-radius: 50%;
-            transition: var(--transicao);
-        }
-
-        .social-link:hover {
-            background-color: var(--cor-primaria);
-            transform: translateY(-5px);
-        }
-
-        .contato-form {
-            background-color: var(--cor-fundo);
-            padding: 30px;
-            border-radius: var(--borda-radius);
-            box-shadow: var(--sombra);
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-control {
-            width: 100%;
-            padding: 12px 15px;
-            border: 1px solid #ddd;
-            border-radius: var(--borda-radius);
-            font-family: var(--fonte-principal);
-            font-size: 1rem;
-            transition: var(--transicao);
-        }
-
-        .form-control:focus {
-            border-color: var(--cor-primaria);
-            outline: none;
-            box-shadow: 0 0 0 3px rgba(255, 133, 162, 0.2);
-        }
-
-        textarea.form-control {
-            resize: vertical;
-            min-height: 120px;
-        }
-
-        .submit-btn {
-            width: 100%;
-        }
-
-        /* FAQ */
-        .faq {
-            background-color: var(--cor-fundo);
-        }
-
-        .accordion {
-            border: 1px solid #eee;
-            border-radius: var(--borda-radius);
-            overflow: hidden;
-            margin-bottom: 15px;
-        }
-
-        .accordion-header {
-            background-color: var(--cor-fundo);
-            padding: 15px 20px;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid transparent;
-            transition: var(--transicao);
-        }
-
-        .accordion-header:hover {
-            background-color: var(--cor-fundo-alternativa);
-        }
-
-        .accordion-header h3 {
-            font-size: 1.1rem;
-            margin: 0;
-        }
-
-        .accordion-icon {
-            font-size: 1.2rem;
-            transition: var(--transicao);
-        }
-
-        .accordion-content {
-            padding: 0;
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease, padding 0.3s ease;
-        }
-
-        .accordion.active .accordion-header {
-            border-bottom: 1px solid #eee;
-        }
-
-        .accordion.active .accordion-icon {
-            transform: rotate(180deg);
-        }
-
-        .accordion.active .accordion-content {
-            padding: 20px;
-            max-height: 1000px;
-        }
-
-        /* Instagram Feed */
-        .instagram {
-            background-color: var(--cor-fundo-alternativa);
-            text-align: center;
+          grid-template-columns: 1fr;
         }
 
         .instagram-feed {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-            gap: 15px;
-            margin-bottom: 30px;
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 576px) {
+        h1 {
+          font-size: 2rem;
         }
 
-        .instagram-item {
-            border-radius: var(--borda-radius);
-            overflow: hidden;
-            position: relative;
+        h2 {
+          font-size: 1.5rem;
         }
 
-        .instagram-item img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            display: block;
-            transition: var(--transicao);
+        .section {
+          padding: 50px 0;
         }
 
-        .instagram-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(255, 77, 109, 0.7);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transition: var(--transicao);
+        .produtos-grid,
+        .depoimentos-grid {
+          grid-template-columns: 1fr;
         }
 
-        .instagram-overlay i {
-            color: white;
-            font-size: 2rem;
-        }
-
-        .instagram-item:hover img {
-            transform: scale(1.1);
-        }
-
-        .instagram-item:hover .instagram-overlay {
-            opacity: 1;
-        }
-
-        .instagram-follow {
-            display: inline-block;
-            font-weight: 600;
-            font-size: 1.1rem;
-        }
-
-        /* CTA */
         .cta {
-            background-image: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), url('/api/placeholder/1920/600');
-            background-size: cover;
-            background-attachment: fixed;
-            text-align: center;
-            padding: 100px 0;
+          padding: 60px 0;
         }
 
         .cta h2 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+          font-size: 1.8rem;
         }
-
-        .cta p {
-            max-width: 700px;
-            margin: 0 auto 30px;
-            font-size: 1.1rem;
-        }
-
-        /* Footer */
-        footer {
-            background-color: #333;
-            color: white;
-            padding: 60px 0 0;
-        }
-
-        .footer-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            margin-bottom: 40px;
-        }
-
-        .footer-item h3 {
-            color: white;
-            margin-bottom: 20px;
-            position: relative;
-            padding-bottom: 10px;
-        }
-
-        .footer-item h3::after {
-            content: '';
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 40px;
-            height: 2px;
-            background-color: var(--cor-destaque);
-        }
-
-        .footer-links {
-            list-style: none;
-        }
-
-        .footer-links li {
-            margin-bottom: 10px;
-        }
-
-        .footer-links a {
-            color: #ddd;
-            transition: var(--transicao);
-        }
-
-        .footer-links a:hover {
-            color: var(--cor-destaque);
-            padding-left: 5px;
-        }
-
-        .footer-newsletter p {
-            color: #ddd;
-            margin-bottom: 20px;
-        }
-
-        .newsletter-form {
-            display: flex;
-        }
-
-        .newsletter-input {
-            padding: 10px 15px;
-            border: none;
-            flex-grow: 1;
-            border-radius: var(--borda-radius) 0 0 var(--borda-radius);
-        }
-
-        .newsletter-btn {
-            background-color: var(--cor-destaque);
-            color: white;
-            border: none;
-            padding: 0 15px;
-            border-radius: 0 var(--borda-radius) var(--borda-radius) 0;
-            cursor: pointer;
-            transition: var(--transicao);
-        }
-
-        .newsletter-btn:hover {
-            background-color: var(--cor-primaria);
-        }
-
-        .copyright {
-            text-align: center;
-            padding: 20px 0;
-            border-top: 1px solid #444;
-            font-size: 0.9rem;
-            color: #ddd;
-        }
-
-        /* Whatsapp Flutuante */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            background-color: #25d366;
-            color: white;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-            z-index: 100;
-            transition: var(--transicao);
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            background-color: #20b956;
-        }
-
-        /* Responsividade */
-        @media (max-width: 1024px) {
-            .section {
-                padding: 60px 0;
-            }
-            
-            .hero h1 {
-                font-size: 2.5rem;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .mobile-menu {
-                display: block;
-            }
-            
-            .nav-menu {
-                position: fixed;
-                top: 80px;
-                left: -100%;
-                flex-direction: column;
-                background-color: var(--cor-fundo);
-                width: 100%;
-                text-align: center;
-                transition: 0.3s;
-                box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
-                padding: 20px 0;
-            }
-            
-            .nav-menu.active {
-                left: 0;
-            }
-            
-            .nav-item {
-                margin: 15px 0;
-            }
-            
-            .hero {
-                height: auto;
-                padding: 150px 0 80px;
-            }
-            
-            .hero h1 {
-                font-size: 2rem;
-            }
-            
-            .hero-btns {
-                flex-direction: column;
-                gap: 15px;
-            }
-            
-            .sobre-content, 
-            .contato-container {
-                grid-template-columns: 1fr;
-            }
-            
-            .instagram-feed {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 576px) {
-            h1 {
-                font-size: 2rem;
-            }
-            
-            h2 {
-                font-size: 1.5rem;
-            }
-            
-            .section {
-                padding: 50px 0;
-            }
-            
-            .produtos-grid,
-            .depoimentos-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .cta {
-                padding: 60px 0;
-            }
-            
-            .cta h2 {
-                font-size: 1.8rem;
-            }
-        }
+      }
     </style>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <!-- Header -->
     <header>
-        <div class="container">
-            <nav class="navbar">
-                <a href="#home" class="logo">Doces<span>Encantados</span></a>
-                <div class="mobile-menu">
-                    <i class="fas fa-bars"></i>
-                </div>
-                <ul class="nav-menu">
-                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="#sobre" class="nav-link">Sobre</a></li>
-                    <li class="nav-item"><a href="#produtos" class="nav-link">Produtos</a></li>
-                    <li class="nav-item"><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
-                    <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
+      <div class="container">
+        <nav class="navbar">
+          <a href="#home" class="logo">Doces<span>Contentess</span></a>
+          <div class="mobile-menu">
+            <i class="fas fa-bars"></i>
+          </div>
+          <ul class="nav-menu">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item">
+              <a href="#sobre" class="nav-link">Sobre</a>
+            </li>
+            <li class="nav-item">
+              <a href="#produtos" class="nav-link">Produtos</a>
+            </li>
+            <li class="nav-item">
+              <a href="#depoimentos" class="nav-link">Depoimentos</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contato" class="nav-link">Contato</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Arte em Forma de Doces</h1>
-                <p>Confeitaria artesanal especializada em bolos decorados, doces finos e personalizados para tornar seu evento inesquecível.</p>
-                <div class="hero-btns">
-                    <a href="#produtos" class="btn">Ver Produtos</a>
-                    <a href="#contato" class="btn secondary-btn">Fale Conosco</a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="hero-content">
+          <h1>Arte em Forma de Doces</h1>
+          <p>
+            Confeitaria artesanal especializada em bolos decorados, doces finos
+            e personalizados para tornar seu evento inesquecível.
+          </p>
+          <div class="hero-btns">
+            <a href="#produtos" class="btn">Ver Produtos</a>
+            <a href="#contato" class="btn secondary-btn">Fale Conosco</a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Sobre -->
     <section id="sobre" class="sobre section">
-        <div class="container">
-            <div class="sobre-content">
-                <div class="sobre-img">
-                    <img src="/api/placeholder/600/600" alt="Confeiteira preparando doces">
-                </div>
-                <div class="sobre-text">
-                    <h2>Quem Somos</h2>
-                    <p>Bem-vindo à Doces Encantados, onde cada doce é preparado com amor e dedicação. Há mais de 10 anos, transformamos ingredientes selecionados em verdadeiras obras de arte confeiteira.</p>
-                    <p>Nossa missão é proporcionar momentos de felicidade através de sabores únicos e apresentações deslumbrantes, sempre respeitando tradições de confeitaria e inovando com técnicas modernas.</p>
-                    <p>Todos os nossos produtos são feitos artesanalmente, priorizando ingredientes naturais e de alta qualidade. Cada encomenda recebe atenção personalizada para atender perfeitamente às necessidades dos nossos clientes.</p>
-                    <a href="#contato" class="btn">Entre em Contato</a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="sobre-content">
+          <div class="sobre-img">
+            <img
+              src="/api/placeholder/600/600"
+              alt="Confeiteira preparando doces"
+            />
+          </div>
+          <div class="sobre-text">
+            <h2>Quem Somos</h2>
+            <p>
+              Bem-vindo à Doces Contentess, onde cada doce é preparado com amor
+              e dedicação. Há mais de 10 anos, transformamos ingredientes
+              selecionados em verdadeiras obras de arte confeiteira.
+            </p>
+            <p>
+              Nossa missão é proporcionar momentos de felicidade através de
+              sabores únicos e apresentações deslumbrantes, sempre respeitando
+              tradições de confeitaria e inovando com técnicas modernas.
+            </p>
+            <p>
+              Todos os nossos produtos são feitos artesanalmente, priorizando
+              ingredientes naturais e de alta qualidade. Cada encomenda recebe
+              atenção personalizada para atender perfeitamente às necessidades
+              dos nossos clientes.
+            </p>
+            <a href="#contato" class="btn">Entre em Contato</a>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Produtos -->
     <section id="produtos" class="produtos section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Nossos Produtos</h2>
-            </div>
-            <div class="produtos-grid">
-                <div class="produto-card">
-                    <div class="produto-img">
-                        <img src="/api/placeholder/400/400" alt="Bolo de Casamento">
-                    </div>
-                    <div class="produto-info">
-                        <h3>Bolos de Casamento</h3>
-                        <p>Bolos elegantes e sofisticados para o seu grande dia, com design personalizado e sabores exclusivos.</p>
-                        <div class="produto-price">A partir de R$ 350,00</div>
-                        <a href="#contato" class="btn produto-btn">Consultar</a>
-                    </div>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-img">
-                        <img src="/api/placeholder/400/400" alt="Bolos Temáticos">
-                    </div>
-                    <div class="produto-info">
-                        <h3>Bolos Temáticos</h3>
-                        <p>Bolos personalizados com temas específicos para aniversários, comemorações e eventos especiais.</p>
-                        <div class="produto-price">A partir de R$ 180,00</div>
-                        <a href="#contato" class="btn produto-btn">Consultar</a>
-                    </div>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-img">
-                        <img src="/api/placeholder/400/400" alt="Doces Finos">
-                    </div>
-                    <div class="produto-info">
-                        <h3>Doces Finos</h3>
-                        <p>Brigadeiros gourmet, bombons, camafeus e outros doces finos para festas e eventos corporativos.</p>
-                        <div class="produto-price">A partir de R$ 5,00/un</div>
-                        <a href="#contato" class="btn produto-btn">Consultar</a>
-                    </div>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-img">
-                        <img src="/api/placeholder/400/400" alt="Cup Cakes">
-                    </div>
-                    <div class="produto-info">
-                        <h3>Cup Cakes</h3>
-                        <p>Deliciosos cupcakes decorados para festas, lembrancinhas e mesas de doces temáticas.</p>
-                        <div class="produto-price">A partir de R$ 12,00/un</div>
-                        <a href="#contato" class="btn produto-btn">Consultar</a>
-                    </div>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-img">
-                        <img src="/api/placeholder/400/400" alt="Tortas">
-                    </div>
-                    <div class="produto-info">
-                        <h3>Tortas Especiais</h3>
-                        <p>Tortas cremosas, frutas frescas e massa artesanal para qualquer ocasião especial.</p>
-                        <div class="produto-price">A partir de R$ 120,00</div>
-                        <a href="#contato" class="btn produto-btn">Consultar</a>
-                    </div>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-img">
-                        <img src="/api/placeholder/400/400" alt="Sobremesas">
-                    </div>
-                    <div class="produto-info">
-                        <h3>Sobremesas no Pote</h3>
-                        <p>Diversas opções de sobremesas no pote, ideais para presentear ou para eventos.</p>
-                        <div class="produto-price">A partir de R$ 15,00/un</div>
-                        <a href="#contato" class="btn produto-btn">Consultar</a>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-title">
+          <h2>Nossos Produtos</h2>
         </div>
+        <div class="produtos-grid">
+          <div class="produto-card">
+            <div class="produto-img">
+              <img src="/api/placeholder/400/400" alt="Bolo de Casamento" />
+            </div>
+            <div class="produto-info">
+              <h3>Bolos de Casamento</h3>
+              <p>
+                Bolos elegantes e sofisticados para o seu grande dia, com design
+                personalizado e sabores exclusivos.
+              </p>
+              <div class="produto-price">A partir de R$ 350,00</div>
+              <a href="#contato" class="btn produto-btn">Consultar</a>
+            </div>
+          </div>
+          <div class="produto-card">
+            <div class="produto-img">
+              <img src="/api/placeholder/400/400" alt="Bolos Temáticos" />
+            </div>
+            <div class="produto-info">
+              <h3>Bolos Temáticos</h3>
+              <p>
+                Bolos personalizados com temas específicos para aniversários,
+                comemorações e eventos especiais.
+              </p>
+              <div class="produto-price">A partir de R$ 180,00</div>
+              <a href="#contato" class="btn produto-btn">Consultar</a>
+            </div>
+          </div>
+          <div class="produto-card">
+            <div class="produto-img">
+              <img src="/api/placeholder/400/400" alt="Doces Finos" />
+            </div>
+            <div class="produto-info">
+              <h3>Doces Finos</h3>
+              <p>
+                Brigadeiros gourmet, bombons, camafeus e outros doces finos para
+                festas e eventos corporativos.
+              </p>
+              <div class="produto-price">A partir de R$ 5,00/un</div>
+              <a href="#contato" class="btn produto-btn">Consultar</a>
+            </div>
+          </div>
+          <div class="produto-card">
+            <div class="produto-img">
+              <img src="/api/placeholder/400/400" alt="Cup Cakes" />
+            </div>
+            <div class="produto-info">
+              <h3>Cup Cakes</h3>
+              <p>
+                Deliciosos cupcakes decorados para festas, lembrancinhas e mesas
+                de doces temáticas.
+              </p>
+              <div class="produto-price">A partir de R$ 12,00/un</div>
+              <a href="#contato" class="btn produto-btn">Consultar</a>
+            </div>
+          </div>
+          <div class="produto-card">
+            <div class="produto-img">
+              <img src="/api/placeholder/400/400" alt="Tortas" />
+            </div>
+            <div class="produto-info">
+              <h3>Tortas Especiais</h3>
+              <p>
+                Tortas cremosas, frutas frescas e massa artesanal para qualquer
+                ocasião especial.
+              </p>
+              <div class="produto-price">A partir de R$ 120,00</div>
+              <a href="#contato" class="btn produto-btn">Consultar</a>
+            </div>
+          </div>
+          <div class="produto-card">
+            <div class="produto-img">
+              <img src="/api/placeholder/400/400" alt="Sobremesas" />
+            </div>
+            <div class="produto-info">
+              <h3>Sobremesas no Pote</h3>
+              <p>
+                Diversas opções de sobremesas no pote, ideais para presentear ou
+                para eventos.
+              </p>
+              <div class="produto-price">A partir de R$ 15,00/un</div>
+              <a href="#contato" class="btn produto-btn">Consultar</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Depoimentos -->
     <section id="depoimentos" class="depoimentos section">
-        <div class="container">
-            <div class="section-title">
-                <h2>O Que Dizem Nossos Clientes</h2>
-            </div>
-            <div class="depoimentos-grid">
-                <div class="depoimento-card">
-                    <div class="estrelas">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p>"Os bolos da Doces Encantados são simplesmente maravilhosos! Encomendei para o aniversário da minha filha e todos os convidados ficaram impressionados com a beleza e o sabor. Superou todas as expectativas!"</p>
-                    <div class="cliente-info">
-                        <div class="cliente-img">
-                            <img src="/api/placeholder/100/100" alt="Cliente">
-                        </div>
-                        <div>
-                            <div class="cliente-nome">Maria Silva</div>
-                            <div>Rio de Janeiro</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="depoimento-card">
-                    <div class="estrelas">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p>"Encomendei doces para um evento corporativo e foi um sucesso absoluto! A apresentação impecável e o sabor incrível fizeram toda a diferença. O atendimento personalizado também merece destaque. Recomendo fortemente!"</p>
-                    <div class="cliente-info">
-                        <div class="cliente-img">
-                            <img src="/api/placeholder/100/100" alt="Cliente">
-                        </div>
-                        <div>
-                            <div class="cliente-nome">Pedro Oliveira</div>
-                            <div>São Paulo</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="depoimento-card">
-                    <div class="estrelas">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                    </div>
-                    <p>"O bolo para meu casamento foi um sonho realizado! Além de lindo visualmente, estava delicioso e macio. Todos os convidados elogiaram muito. O profissionalismo e a atenção aos detalhes fazem toda a diferença."</p>
-                    <div class="cliente-info">
-                        <div class="cliente-img">
-                            <img src="/api/placeholder/100/100" alt="Cliente">
-                        </div>
-                        <div>
-                            <div class="cliente-nome">Carolina Santos</div>
-                            <div>Belo Horizonte</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-title">
+          <h2>O Que Dizem Nossos Clientes</h2>
         </div>
+        <div class="depoimentos-grid">
+          <div class="depoimento-card">
+            <div class="estrelas">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "Os bolos da Doces Contentess são simplesmente maravilhosos!
+              Encomendei para o aniversário da minha filha e todos os convidados
+              ficaram impressionados com a beleza e o sabor. Superou todas as
+              expectativas!"
+            </p>
+            <div class="cliente-info">
+              <div class="cliente-img">
+                <img src="/api/placeholder/100/100" alt="Cliente" />
+              </div>
+              <div>
+                <div class="cliente-nome">Maria Silva</div>
+                <div>Rio de Janeiro</div>
+              </div>
+            </div>
+          </div>
+          <div class="depoimento-card">
+            <div class="estrelas">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "Encomendei doces para um evento corporativo e foi um sucesso
+              absoluto! A apresentação impecável e o sabor incrível fizeram toda
+              a diferença. O atendimento personalizado também merece destaque.
+              Recomendo fortemente!"
+            </p>
+            <div class="cliente-info">
+              <div class="cliente-img">
+                <img src="/api/placeholder/100/100" alt="Cliente" />
+              </div>
+              <div>
+                <div class="cliente-nome">Pedro Oliveira</div>
+                <div>São Paulo</div>
+              </div>
+            </div>
+          </div>
+          <div class="depoimento-card">
+            <div class="estrelas">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>
+              "O bolo para meu casamento foi um sonho realizado! Além de lindo
+              visualmente, estava delicioso e macio. Todos os convidados
+              elogiaram muito. O profissionalismo e a atenção aos detalhes fazem
+              toda a diferença."
+            </p>
+            <div class="cliente-info">
+              <div class="cliente-img">
+                <img src="/api/placeholder/100/100" alt="Cliente" />
+              </div>
+              <div>
+                <div class="cliente-nome">Carolina Santos</div>
+                <div>Belo Horizonte</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Contato -->
     <section id="contato" class="contato section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Entre em Contato</h2>
-            </div>
-            <div class="contato-container">
-                <div class="contato-info">
-                    <h3>Informações de Contato</h3>
-                    <div class="contato-item">
-                        <div class="contato-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-                        <div>
-                            <h4>Endereço</h4>
-                            <p>Rua das Flores, 123 - Centro<br>Rio de Janeiro - RJ, 20000-000</p>
-                        </div>
-                    </div>
-                    <div class="contato-item">
-                        <div class="contato-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div>
-                            <h4>Telefone</h4>
-                            <p>(21) 98765-4321</p>
-                        </div>
-                    </div>
-                    <div class="contato-item">
-                        <div class="contato-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>contato@docesencantados.com.br</p>
-                        </div>
-                    </div>
-                    <div class="contato-item">
-                        <div class="contato-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-                        <div>
-                            <h4>Horário de Atendimento</h4>
-                            <p>Segunda à Sexta: 9h às 18h<br>Sábado: 9h às 13h</p>
-                        </div>
-                    </div>
-                    <div class="social-media">
-                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
-                    </div>
-                </div>
-                <div class="contato-form">
-                    <h3>Envie sua Mensagem</h3>
-                    <form id="contact-form" action="#" method="POST">
-                        <div class="form-group">
-                            <input type="text" class="form-control" id="nome" name="nome" placeholder="Seu Nome" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" class="form-control" id="email" name="email" placeholder="Seu Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="Seu Telefone">
-                        </div>
-                        <div class="form-group">
-                            <select class="form-control" id="assunto" name="assunto" required>
-                                <option value="">Selecione o Assunto</option>
-                                <option value="orcamento">Orçamento</option>
-                                <option value="evento">Evento</option>
-                                <option value="encomenda">Encomenda</option>
-                                <option value="outro">Outro</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <textarea class="form-control" id="mensagem" name="mensagem" placeholder="Sua Mensagem" required></textarea>
-                        </div>
-                        <button type="submit" class="btn submit-btn">Enviar Mensagem</button>
-                    </form>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-title">
+          <h2>Entre em Contato</h2>
         </div>
+        <div class="contato-container">
+          <div class="contato-info">
+            <h3>Informações de Contato</h3>
+            <div class="contato-item">
+              <div class="contato-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <h4>Endereço</h4>
+                <p>
+                  Rua das Flores, 123 - Centro<br />Rio de Janeiro - RJ,
+                  20000-000
+                </p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <h4>Telefone</h4>
+                <p>(21) 98765-4321</p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p>contato@docesContentess.com.br</p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <div class="contato-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div>
+                <h4>Horário de Atendimento</h4>
+                <p>Segunda à Sexta: 9h às 18h<br />Sábado: 9h às 13h</p>
+              </div>
+            </div>
+            <div class="social-media">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-pinterest"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contato-form">
+            <h3>Envie sua Mensagem</h3>
+            <form id="contact-form" action="#" method="POST">
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  id="nome"
+                  name="nome"
+                  placeholder="Seu Nome"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="email"
+                  placeholder="Seu Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="telefone"
+                  name="telefone"
+                  placeholder="Seu Telefone"
+                />
+              </div>
+              <div class="form-group">
+                <select
+                  class="form-control"
+                  id="assunto"
+                  name="assunto"
+                  required
+                >
+                  <option value="">Selecione o Assunto</option>
+                  <option value="orcamento">Orçamento</option>
+                  <option value="evento">Evento</option>
+                  <option value="encomenda">Encomenda</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea
+                  class="form-control"
+                  id="mensagem"
+                  name="mensagem"
+                  placeholder="Sua Mensagem"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn submit-btn">
+                Enviar Mensagem
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- FAQ -->
     <section class="faq section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Perguntas Frequentes</h2>
-            </div>
-            <div class="accordion">
-                <div class="accordion-header">
-                    <h3>Como faço para encomendar?</h3>
-                    <div class="accordion-icon">
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                </div>
-                <div class="accordion-content">
-                    <p>Para fazer uma encomenda, você pode entrar em contato conosco através do formulário no site, pelo WhatsApp, ou por email. Recomendamos que faça sua encomenda com pelo menos 7 dias de antecedência para bolos personalizados e 3 dias para doces.</p>
-                </div>
-            </div>
-            <div class="accordion">
-                <div class="accordion-header">
-                    <h3>Quais são as formas de pagamento?</h3>
-                    <div class="accordion-icon">
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                </div>
-                <div class="accordion-content">
-                    <p>Aceitamos pagamentos em dinheiro, PIX, transferência bancária e cartões de crédito/débito. Para encomendas, solicitamos um sinal de 50% do valor para confirmar o pedido, e o restante pode ser pago na entrega ou retirada.</p>
-                </div>
-            </div>
-            <div class="accordion">
-                <div class="accordion-header">
-                    <h3>Vocês fazem entregas?</h3>
-                    <div class="accordion-icon">
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                </div>
-                <div class="accordion-content">
-                    <p>Sim, fazemos entregas em toda a região metropolitana. O valor da taxa de entrega varia conforme a distância. Para regiões mais afastadas, podemos analisar a viabilidade caso a caso.</p>
-                </div>
-            </div>
-            <div class="accordion">
-                <div class="accordion-header">
-                    <h3>Quais sabores de bolos vocês oferecem?</h3>
-                    <div class="accordion-icon">
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                </div>
-                <div class="accordion-content">
-                    <p>Oferecemos uma grande variedade de sabores, como chocolate, baunilha, red velvet, coco, limão, maracujá, entre outros. Também temos opções de recheios diversos como brigadeiro, doce de leite, frutas, mousses e cremes. Entre em contato para conhecer nosso cardápio completo.</p>
-                </div>
-            </div>
-            <div class="accordion">
-                <div class="accordion-header">
-                    <h3>Vocês têm opções para dietas específicas?</h3>
-                    <div class="accordion-icon">
-                        <i class="fas fa-chevron-down"></i>
-                    </div>
-                </div>
-                <div class="accordion-content">
-                    <p>Sim, temos opções sem glúten, sem lactose, veganas e com menos açúcar. Informe suas necessidades dietéticas no momento da encomenda para que possamos atendê-lo da melhor forma possível.</p>
-                </div>
-            </div>
+      <div class="container">
+        <div class="section-title">
+          <h2>Perguntas Frequentes</h2>
         </div>
+        <div class="accordion">
+          <div class="accordion-header">
+            <h3>Como faço para encomendar?</h3>
+            <div class="accordion-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Para fazer uma encomenda, você pode entrar em contato conosco
+              através do formulário no site, pelo WhatsApp, ou por email.
+              Recomendamos que faça sua encomenda com pelo menos 7 dias de
+              antecedência para bolos personalizados e 3 dias para doces.
+            </p>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header">
+            <h3>Quais são as formas de pagamento?</h3>
+            <div class="accordion-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Aceitamos pagamentos em dinheiro, PIX, transferência bancária e
+              cartões de crédito/débito. Para encomendas, solicitamos um sinal
+              de 50% do valor para confirmar o pedido, e o restante pode ser
+              pago na entrega ou retirada.
+            </p>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header">
+            <h3>Vocês fazem entregas?</h3>
+            <div class="accordion-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Sim, fazemos entregas em toda a região metropolitana. O valor da
+              taxa de entrega varia conforme a distância. Para regiões mais
+              afastadas, podemos analisar a viabilidade caso a caso.
+            </p>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header">
+            <h3>Quais sabores de bolos vocês oferecem?</h3>
+            <div class="accordion-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Oferecemos uma grande variedade de sabores, como chocolate,
+              baunilha, red velvet, coco, limão, maracujá, entre outros. Também
+              temos opções de recheios diversos como brigadeiro, doce de leite,
+              frutas, mousses e cremes. Entre em contato para conhecer nosso
+              cardápio completo.
+            </p>
+          </div>
+        </div>
+        <div class="accordion">
+          <div class="accordion-header">
+            <h3>Vocês têm opções para dietas específicas?</h3>
+            <div class="accordion-icon">
+              <i class="fas fa-chevron-down"></i>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <p>
+              Sim, temos opções sem glúten, sem lactose, veganas e com menos
+              açúcar. Informe suas necessidades dietéticas no momento da
+              encomenda para que possamos atendê-lo da melhor forma possível.
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Instagram Feed -->
     <section class="instagram section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Siga-nos no Instagram</h2>
-            </div>
-            <div class="instagram-feed">
-                <a href="#" class="instagram-item">
-                    <img src="/api/placeholder/300/300" alt="Instagram Photo">
-                    <div class="instagram-overlay">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </a>
-                <a href="#" class="instagram-item">
-                    <img src="/api/placeholder/300/300" alt="Instagram Photo">
-                    <div class="instagram-overlay">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </a>
-                <a href="#" class="instagram-item">
-                    <img src="/api/placeholder/300/300" alt="Instagram Photo">
-                    <div class="instagram-overlay">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </a>
-                <a href="#" class="instagram-item">
-                    <img src="/api/placeholder/300/300" alt="Instagram Photo">
-                    <div class="instagram-overlay">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </a>
-                <a href="#" class="instagram-item">
-                    <img src="/api/placeholder/300/300" alt="Instagram Photo">
-                    <div class="instagram-overlay">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </a>
-                <a href="#" class="instagram-item">
-                    <img src="/api/placeholder/300/300" alt="Instagram Photo">
-                    <div class="instagram-overlay">
-                        <i class="fab fa-instagram"></i>
-                    </div>
-                </a>
-            </div>
-            <a href="#" class="instagram-follow">
-                <i class="fab fa-instagram"></i> @doces.encantados
-            </a>
+      <div class="container">
+        <div class="section-title">
+          <h2>Siga-nos no Instagram</h2>
         </div>
+        <div class="instagram-feed">
+          <a href="#" class="instagram-item">
+            <img src="/api/placeholder/300/300" alt="Instagram Photo" />
+            <div class="instagram-overlay">
+              <i class="fab fa-instagram"></i>
+            </div>
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="/api/placeholder/300/300" alt="Instagram Photo" />
+            <div class="instagram-overlay">
+              <i class="fab fa-instagram"></i>
+            </div>
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="/api/placeholder/300/300" alt="Instagram Photo" />
+            <div class="instagram-overlay">
+              <i class="fab fa-instagram"></i>
+            </div>
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="/api/placeholder/300/300" alt="Instagram Photo" />
+            <div class="instagram-overlay">
+              <i class="fab fa-instagram"></i>
+            </div>
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="/api/placeholder/300/300" alt="Instagram Photo" />
+            <div class="instagram-overlay">
+              <i class="fab fa-instagram"></i>
+            </div>
+          </a>
+          <a href="#" class="instagram-item">
+            <img src="/api/placeholder/300/300" alt="Instagram Photo" />
+            <div class="instagram-overlay">
+              <i class="fab fa-instagram"></i>
+            </div>
+          </a>
+        </div>
+        <a href="#" class="instagram-follow">
+          <i class="fab fa-instagram"></i> @doces.Contentes
+        </a>
+      </div>
     </section>
 
     <!-- CTA -->
     <section class="cta">
-        <div class="container">
-            <h2>Torne seu evento especial com nossos doces!</h2>
-            <p>Encomende agora e surpreenda seus convidados com criações exclusivas e sabores inesquecíveis.</p>
-            <a href="#contato" class="btn">Faça sua Encomenda</a>
-        </div>
+      <div class="container">
+        <h2>Torne seu evento especial com nossos doces!</h2>
+        <p>
+          Encomende agora e surpreenda seus convidados com criações exclusivas e
+          sabores inesquecíveis.
+        </p>
+        <a href="#contato" class="btn">Faça sua Encomenda</a>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer>
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-item">
+            <h3>Doces Contentes</h3>
+            <p>
+              Confeitaria artesanal especializada em bolos decorados e doces
+              personalizados para festas e eventos especiais.
+            </p>
+          </div>
+          <div class="footer-item">
+            <h3>Links Rápidos</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#sobre">Sobre Nós</a></li>
+              <li><a href="#produtos">Nossos Produtos</a></li>
+              <li><a href="#depoimentos">Depoimentos</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+          <div class="footer-item">
+            <h3>Produtos</h3>
+            <ul class="footer-links">
+              <li><a href="#produtos">Bolos de Casamento</a></li>
+              <li><a href="#produtos">Bolos Temáticos</a></li>
+              <li><a href="#produtos">Doces Finos</a></li>
+              <li><a href="#produtos">Cup Cakes</a></li>
+              <li><a href="#produtos">Tortas Especiais</a></li>
+            </ul>
+          </div>
+          <div class="footer-item footer-newsletter">
+            <h3>Newsletter</h3>
+            <p>
+              Inscreva-se para receber novidades, promoções e dicas de
+              confeitaria.
+            </p>
+            <form class="newsletter-form">
+              <input
+                type="email"
+                class="newsletter-input"
+                placeholder="Seu email"
+                required
+              />
+              <button type="submit" class="newsletter-btn">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
         <div class="container">
-            <div class="footer-container">
-                <div class="footer-item">
-                    <h3>Doces Encantados</h3>
-                    <p>Confeitaria artesanal especializada em bolos decorados e doces personalizados para festas e eventos especiais.</p>
-                </div>
-                <div class="footer-item">
-                    <h3>Links Rápidos</h3>
-                    <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#sobre">Sobre Nós</a></li>
-                        <li><a href="#produtos">Nossos Produtos</a></li>
-                        <li><a href="#depoimentos">Depoimentos</a></li>
-                        <li><a href="#contato">Contato</a></li>
-                    </ul>
-                </div>
-                <div class="footer-item">
-                    <h3>Produtos</h3>
-                    <ul class="footer-links">
-                        <li><a href="#produtos">Bolos de Casamento</a></li>
-                        <li><a href="#produtos">Bolos Temáticos</a></li>
-                        <li><a href="#produtos">Doces Finos</a></li>
-                        <li><a href="#produtos">Cup Cakes</a></li>
-                        <li><a href="#produtos">Tortas Especiais</a></li>
-                    </ul>
-                </div>
-                <div class="footer-item footer-newsletter">
-                    <h3>Newsletter</h3>
-                    <p>Inscreva-se para receber novidades, promoções e dicas de confeitaria.</p>
-                    <form class="newsletter-form">
-                        <input type="email" class="newsletter-input" placeholder="Seu email" required>
-                        <button type="submit" class="newsletter-btn">
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                </div>
-            </div>
+          &copy; 2025 Doces Contentes - Todos os direitos reservados
         </div>
-        <div class="copyright">
-            <div class="container">
-                &copy; 2025 Doces Encantados - Todos os direitos reservados
-            </div>
-        </div>
+      </div>
     </footer>
 
     <!-- Whatsapp Flutuante -->
-    <a href="https://wa.me/5521987654321" class="whatsapp-float" target="_blank">
-        <i class="fab fa-whatsapp"></i>
+    <a
+      href="https://wa.me/5521987654321"
+      class="whatsapp-float"
+      target="_blank"
+    >
+      <i class="fab fa-whatsapp"></i>
     </a>
 
     <!-- Scripts -->
     <script>
-        // Menu Mobile Toggle
-        document.querySelector('.mobile-menu').addEventListener('click', function() {
-            document.querySelector('.nav-menu').classList.toggle('active');
+      // Menu Mobile Toggle
+      document
+        .querySelector(".mobile-menu")
+        .addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.toggle("active");
         });
 
-        // Smooth Scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-                
-                // Close mobile menu when clicking a link
-                document.querySelector('.nav-menu').classList.remove('active');
-            });
+      // Smooth Scroll
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth",
+          });
+
+          // Close mobile menu when clicking a link
+          document.querySelector(".nav-menu").classList.remove("active");
+        });
+      });
+
+      // Accordion
+      document.querySelectorAll(".accordion-header").forEach((header) => {
+        header.addEventListener("click", function () {
+          const accordion = this.parentElement;
+          accordion.classList.toggle("active");
+        });
+      });
+
+      // Form Validation and Submission
+      const contactForm = document.getElementById("contact-form");
+      if (contactForm) {
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Basic form validation
+          const name = document.getElementById("nome").value;
+          const email = document.getElementById("email").value;
+          const message = document.getElementById("mensagem").value;
+
+          if (name && email && message) {
+            // In a real scenario, you would send this data to a server
+            // For demo purposes, we'll just show an alert
+            alert(
+              "Mensagem enviada com sucesso! Em breve entraremos em contato."
+            );
+            contactForm.reset();
+          } else {
+            alert("Por favor, preencha todos os campos obrigatórios.");
+          }
+        });
+      }
+
+      // Add Active Class to Current Section in Navigation
+      window.addEventListener("scroll", function () {
+        const sections = document.querySelectorAll("section");
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        let current = "";
+
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.clientHeight;
+
+          if (pageYOffset >= sectionTop - 200) {
+            current = section.getAttribute("id");
+          }
         });
 
-        // Accordion
-        document.querySelectorAll('.accordion-header').forEach(header => {
-            header.addEventListener('click', function() {
-                const accordion = this.parentElement;
-                accordion.classList.toggle('active');
-            });
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href").substring(1) === current) {
+            link.classList.add("active");
+          }
         });
+      });
 
-        // Form Validation and Submission
-        const contactForm = document.getElementById('contact-form');
-        if (contactForm) {
-            contactForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                
-                // Basic form validation
-                const name = document.getElementById('nome').value;
-                const email = document.getElementById('email').value;
-                const message = document.getElementById('mensagem').value;
-                
-                if (name && email && message) {
-                    // In a real scenario, you would send this data to a server
-                    // For demo purposes, we'll just show an alert
-                    alert('Mensagem enviada com sucesso! Em breve entraremos em contato.');
-                    contactForm.reset();
-                } else {
-                    alert('Por favor, preencha todos os campos obrigatórios.');
-                }
-            });
-        }
-
-        // Add Active Class to Current Section in Navigation
-        window.addEventListener('scroll', function() {
-            const sections = document.querySelectorAll('section');
-            const navLinks = document.querySelectorAll('.nav-link');
-            
-            let current = '';
-            
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
-                
-                if (pageYOffset >= (sectionTop - 200)) {
-                    current = section.getAttribute('id');
-                }
-            });
-            
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href').substring(1) === current) {
-                    link.classList.add('active');
-                }
-            });
-        });
-
-        // Add Schema.org structured data for SEO
-        const schemaScript = document.createElement('script');
-        schemaScript.type = 'application/ld+json';
-        schemaScript.text = JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Bakery",
-            "name": "Doces Encantados",
-            "description": "Confeitaria artesanal especializada em bolos decorados e doces personalizados para festas e eventos especiais.",
-            "image": "/api/placeholder/600/600",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Rua das Flores, 123",
-                "addressLocality": "Rio de Janeiro",
-                "addressRegion": "RJ",
-                "postalCode": "20000-000",
-                "addressCountry": "BR"
-            },
-            "telephone": "+552198765432",
-            "email": "contato@docesencantados.com.br",
-            "url": "https://www.docesencantados.com.br",
-            "sameAs": [
-                "https://www.facebook.com/docesencantados",
-                "https://www.instagram.com/doces.encantados",
-                "https://www.pinterest.com/docesencantados"
-            ],
-            "openingHoursSpecification": [
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                    "opens": "09:00",
-                    "closes": "18:00"
-                },
-                {
-                    "@type": "OpeningHoursSpecification",
-                    "dayOfWeek": "Saturday",
-                    "opens": "09:00",
-                    "closes": "13:00"
-                }
-            ],
-            "priceRange": "$"
-        });
-        document.head.appendChild(schemaScript);
+      // Add Schema.org structured data for SEO
+      const schemaScript = document.createElement("script");
+      schemaScript.type = "application/ld+json";
+      schemaScript.text = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        name: "Doces Contentes",
+        description:
+          "Confeitaria artesanal especializada em bolos decorados e doces personalizados para festas e eventos especiais.",
+        image: "/api/placeholder/600/600",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Rua das Flores, 123",
+          addressLocality: "Rio de Janeiro",
+          addressRegion: "RJ",
+          postalCode: "20000-000",
+          addressCountry: "BR",
+        },
+        telephone: "+552198765432",
+        email: "contato@docesContentes.com.br",
+        url: "https://www.docesContentes.com.br",
+        sameAs: [
+          "https://www.facebook.com/docesContentes",
+          "https://www.instagram.com/doces.Contentes",
+          "https://www.pinterest.com/docesContentes",
+        ],
+        openingHoursSpecification: [
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            opens: "09:00",
+            closes: "18:00",
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            dayOfWeek: "Saturday",
+            opens: "09:00",
+            closes: "13:00",
+          },
+        ],
+        priceRange: "$",
+      });
+      document.head.appendChild(schemaScript);
     </script>
-</body>
+  </body>
 </html>
