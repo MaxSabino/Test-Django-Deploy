@@ -209,7 +209,7 @@ header {
       rgba(255, 255, 255, 0.9),
       rgba(255, 255, 255, 0.7)
     ),
-    url("./imagens/Image_fx5.jpg");
+    url("../imagens/Image_fx5.jpg");
   background-size: cover;
   background-position: center;
   height: 100vh;
@@ -427,12 +427,12 @@ h2 span.highlight {
 }
 
 .produto-img img {
-  width: 80%;
-  height: 80%;
+  width: 90%;
+  /* height: 80%; */
   object-fit: cover;
   transition: var(--transicao);
   margin-top: 1rem;
-  border-radius: 50%;
+  border-radius: 60%;
 }
 
 .produto-card:hover .produto-img img {
