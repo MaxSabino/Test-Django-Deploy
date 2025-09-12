@@ -1,0 +1,342 @@
+/*============ Very large Device ===========*/
+@media (min-width: 1441px) and (max-width: 1918px) {
+  .inner_main_nav_area > ul > li > a {
+    margin: 30px 5px 30px;
+    font-size: 15px;
+  }
+  .witr_youtube_video {
+    height: 100%;
+  }
+}
+/*============ Desktop Device ===========*/
+@media (min-width: 1366px) and (max-width: 1440px) {
+  .main_menu_all_item {
+    margin: 0 136px;
+  }
+  .inner_main_nav_area > ul > li > a {
+    margin: 30px 6px 30px;
+    font-size: 15px;
+  }
+  .witr_youtube_video {
+    height: 100%;
+  }
+}
+/*============ Laptop Device ===========*/
+@media (min-width: 1024px) and (max-width: 1365px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  h1 a,
+  h2 a,
+  h3 a,
+  h4 a,
+  h5 a,
+  h6 a {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  .inner_main_nav_area > ul > li > a {
+    margin: 30px 2px 30px;
+    font-size: 15px;
+  }
+  /* slider area css */
+  .inner_slider_content {
+    width: 90%;
+    margin-left: 30px;
+  }
+  .inner_slider_content h2 {
+    font-size: 60px;
+  }
+  .main_menu_all_item {
+    margin: 0px 20px;
+  }
+  .about_title h2,
+  .service_bk_title h2 {
+    font-size: 38px;
+  }
+  .service_title h3 {
+    font-size: 17px;
+  }
+  .footer_widget h4 {
+    font-size: 18px;
+  }
+  .ycalender_inner {
+    padding: 20px 18px;
+  }
+  .ycalender_inner th {
+    padding: 10px 11px;
+    font-size: 14px;
+  }
+  .witr_youtube_video {
+    height: 100%;
+  }
+  .ycalender_inner td {
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+  .pd_left {
+    padding-left: 0;
+  }
+  .inner_contact_form button {
+    width: 55%;
+  }
+}
+
+/*============= Tablet Large device ===============*/
+@media (min-width: 992px) and (max-width: 1023px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  h1 a,
+  h2 a,
+  h3 a,
+  h4 a,
+  h5 a,
+  h6 a {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  .inner_main_nav_area > ul > li > a {
+    margin: 30px 2px 30px;
+    font-size: 14px;
+  }
+  /* slider area css */
+  .inner_slider_content {
+    width: 90%;
+    margin-left: 30px;
+  }
+  .inner_slider_content h2 {
+    font-size: 60px;
+  }
+  .main_menu_all_item {
+    margin: 0px 20px;
+  }
+  .about_title h2,
+  .service_bk_title h2 {
+    font-size: 38px;
+  }
+  .service_title h3 {
+    font-size: 17px;
+  }
+  .footer_widget h4 {
+    font-size: 18px;
+  }
+  .witr_youtube_video {
+    height: 100%;
+  }
+  .ycalender_inner {
+    padding: 20px 18px;
+  }
+  .ycalender_inner th {
+    padding: 10px 11px;
+    font-size: 14px;
+  }
+  .ycalender_inner td {
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+  .pd_left {
+    padding-left: 0;
+  }
+  .inner_contact_form button {
+    width: 55%;
+  }
+}
+
+/*============= Tablet device ===============*/
+@media (min-width: 768px) and (max-width: 991px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  h1 a,
+  h2 a,
+  h3 a,
+  h4 a,
+  h5 a,
+  h6 a {
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  h2::after {
+    left: 60px;
+  }
+
+  .mobile_logo_area {
+    display: block !important;
+    padding: 20px 0 20px;
+  }
+  /* main nav area css */
+  .main_menu_area {
+    display: none;
+  }
+  /* slider area css */
+  .inner_slider_content {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 120px;
+    text-align: center;
+  }
+  .inner_slider_content h2 {
+    font-size: 55px;
+  }
+  .inner_slider_content p {
+    width: 75%;
+    margin: 15px 0 25px;
+    text-align: center;
+  }
+  .about_title h2 {
+    font-size: 28px;
+    text-align: center;
+  }
+  .sllider_btn a {
+    padding: 14px 37px;
+  }
+  .inner_video_area {
+    padding: 160px 0;
+  }
+  .testimonial_area {
+    padding: 60px 0 100px;
+  }
+  .service_bk_title h2 {
+    font-size: 32px;
+  }
+  .witr_youtube_video {
+    height: 100%;
+  }
+  #scrollUp {
+    bottom: 60px;
+  }
+  .pd_left {
+    padding-left: 0;
+  }
+  .ycalender_inner {
+    padding: 20px 14px;
+  }
+  .inner_contact_form button {
+    width: 55%;
+  }
+}
+
+/*============= mobile large device ===============*/
+@media (max-width: 767px) {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  h1 a,
+  h2 a,
+  h3 a,
+  h4 a,
+  h5 a,
+  h6 a {
+    font-size: 18px;
+    font-weight: 500;
+  }
+  h2::after {
+    left: 150px;
+  }
+  .mobile_logo_area {
+    display: block !important;
+    padding: 20px 0 20px;
+  }
+  /* main nav area css */
+  .main_menu_area {
+    display: none;
+  }
+  .inner_breadcum_area h1 {
+    font-size: 29px;
+  }
+  .inner_breadcum_area ul li {
+    font-size: 14px;
+  }
+  .inner_breadcum_area {
+    padding: 100px 0;
+    text-align: center;
+  }
+  /* slider area css */
+  .inner_slider_content {
+    margin: 0 auto 0;
+    text-align: center;
+    width: 100%;
+    margin-top: 100px;
+  }
+  .inner_slider_content p {
+    width: 100%;
+  }
+  .inner_slider_area {
+    height: 750px;
+    background-position: left;
+  }
+  .inner_slider_content h2 {
+    font-size: 35px;
+  }
+  .sllider_btn a {
+    padding: 14px 22px;
+  }
+  .witrlistw ul {
+    justify-content: center;
+  }
+  .slider_witrlistw {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+  }
+  .about_title h2 {
+    font-size: 25px;
+  }
+  .section_title h2,
+  .service_bk_title h2 {
+    font-size: 28px;
+  }
+  .shop_area .portfolio_nav ul li {
+    margin: 0 2px;
+  }
+  .inner_video_area {
+    padding: 100px 0;
+  }
+  .inner_counter_thumb h2,
+  .inner_counter_thumb h4 {
+    font-size: 50px;
+  }
+  .about_shap {
+    display: none;
+  }
+  .testimonial_area {
+    padding: 0 0 100px;
+  }
+  .footer_area,
+  .copy_right_text p {
+    text-align: center;
+  }
+  .witr_youtube_video {
+    height: 100%;
+  }
+  .ycalender_inner {
+    padding: 20px 0px;
+  }
+  .ycalender_inner th {
+    padding: 10px 14px;
+  }
+  .inner_contact_form button {
+    width: 100%;
+  }
+  .pd_left {
+    padding-left: 0;
+  }
+  #scrollUp {
+    bottom: 84px;
+    right: 10px;
+  }
+}
