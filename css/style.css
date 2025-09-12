@@ -422,7 +422,7 @@ h2 span.highlight {
 }
 
 .produto-img {
-  height: 200px;
+  height: auto;
   overflow: hidden;
 }
 
@@ -432,7 +432,8 @@ h2 span.highlight {
   object-fit: cover;
   transition: var(--transicao);
   margin-top: 1rem;
-  border-radius: 60%;
+  border-radius: 50%;
+  padding: 1rem;
 }
 
 .produto-card:hover .produto-img img {
