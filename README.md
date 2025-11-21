@@ -5,7 +5,7 @@ Deploy do Django no PythonAnyWhere
 Aplicação para testar deploy do Django no PythonAnyWhere
 
 Objetivo:
-Criar um ambiente para instalação e configuração inicial do Django padronizando para futuros projetos.
+Criar um ambiente para instalação e configuração inicial do Django padronizado para futuros projetos.
 
 Procedimentos seguidos:
 
